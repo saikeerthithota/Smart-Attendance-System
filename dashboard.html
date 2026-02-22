@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-page">
+
+<div class="dashboard-box">
+  <h3 id="welcomeUser"></h3>
+  <h2>Dashboard</h2>
+
+  <a href="add-student.html"><button>➕ Add Student</button></a>
+  <a href="attendance.html"><button>📝 Mark Attendance</button></a>
+  <a href="records.html"><button>📊 View Records</button></a>
+  <button onclick="logout()">🚪 Logout</button>
+</div>
+
+<script src="script.js"></script>
+<script>
+  checkLogin();
+</script>
+</body>
+</html>

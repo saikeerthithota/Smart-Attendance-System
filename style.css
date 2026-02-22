@@ -1,0 +1,189 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+input, select, button {
+  padding: 10px;
+  margin: 8px;
+  width: 90%;
+  border-radius: 5px;
+  border: none;
+}
+
+button {
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* ================= HOME PAGE ================= */
+.home-page {
+  background: linear-gradient(to right, #00b09b, #96c93d);
+}
+
+.home-container {
+  width: 450px;
+  margin: 120px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+}
+
+.tagline {
+  margin: 10px 0 20px;
+}
+
+/* Emoji Animation */
+.emoji-box span {
+  font-size: 35px;
+  margin: 10px;
+  display: inline-block;
+  animation: floatEmoji 2s infinite ease-in-out;
+}
+
+.emoji-box span:nth-child(2) { animation-delay: 0.3s; }
+.emoji-box span:nth-child(3) { animation-delay: 0.6s; }
+.emoji-box span:nth-child(4) { animation-delay: 0.9s; }
+
+@keyframes floatEmoji {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+/* ================= LOGIN PAGE ================= */
+.login-page {
+  background: linear-gradient(to right, #8360c3, #2ebf91);
+}
+
+.login-box {
+  width: 350px;
+  margin: 150px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.login-page button {
+  background: #2ebf91;
+  color: white;
+}
+
+/* ================= DASHBOARD ================= */
+.dashboard-page {
+  background: linear-gradient(to right, #141e30, #243b55);
+  color: white;
+}
+
+.dashboard-box {
+  width: 400px;
+  margin: 120px auto;
+  background: #1f2a44;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.dashboard-page button {
+  background: #00c6ff;
+  color: white;
+}
+
+/* ================= ADD STUDENT ================= */
+.add-student-page {
+  background: linear-gradient(to right, #ff9966, #ff5e62);
+}
+
+.form-box {
+  width: 400px;
+  margin: 120px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+/* ================= ATTENDANCE ================= */
+.attendance-page {
+  background: linear-gradient(to right, #56ccf2, #2f80ed);
+}
+
+.attendance-page h2 {
+  color: white;
+}
+
+table {
+  width: 85%;
+  margin: 20px auto;
+  background: white;
+  border-collapse: collapse;
+}
+
+th {
+  background: #2f80ed;
+  color: white;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.delete-btn {
+  background: red;
+  color: white;
+}
+
+/* ================= RECORDS ================= */
+.records-page {
+  background: linear-gradient(to right, #654ea3, #eaafc8);
+}
+
+.records-page h2 {
+  color: white;
+}
+
+/* BACK BUTTON */
+.back-btn {
+  background: black;
+  color: white;
+}
+
+/* ================= LOADER ================= */
+.loader {
+  display: none;
+  margin: 15px auto;
+  border: 6px solid #ddd;
+  border-top: 6px solid #2ebf91;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  100% { transform: rotate(360deg); }
+}
+
+/* ================= SHAKE ================= */
+.shake {
+  animation: shakeAnim 0.4s;
+}
+
+@keyframes shakeAnim {
+  0%   { transform: translateX(0); }
+  20%  { transform: translateX(-8px); }
+  40%  { transform: translateX(8px); }
+  60%  { transform: translateX(-8px); }
+  80%  { transform: translateX(8px); }
+  100% { transform: translateX(0); }
+}
